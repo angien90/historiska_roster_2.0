@@ -9,6 +9,12 @@ const currentPage = ref(0);
 
 const items = [
   {
+    to: "/valinge",
+    src: "/images/valinge/valinge.webp",
+    alt: "Lilla Lunden",
+    label: "Lilla Lunden",
+  },
+  {
     to: "/borgvattnet",
     src: "/images/borgvattnet/Borgvattnet.webp",
     alt: "Borgvattnet",

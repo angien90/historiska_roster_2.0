@@ -3,6 +3,14 @@
   "readMore": "Read More",
   "locations": [
     {
+      "name": "Lilla Lunden",
+      "description": "Little Lunden is a scenic and secluded farm located at the end of the road in Valinge parish outside Varberg",      
+      "lat": 57.171228,
+      "lng": 12.381416,
+      "url": "/valinge",
+      "image": "/images/valinge/valinge.webp"
+    },
+    {
       "name": "Borgvattnet Vicarage & Hostel",
       "description": "Sweden's most infamous haunted vicarage nestled in rural Jämtland, offering spine-chilling overnight stays and a deeply mysterious past steeped in supernatural lore.",
       "lat": 63.4249687,
