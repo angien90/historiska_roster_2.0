@@ -7,6 +7,7 @@ import PlaceHeader from "../components/PlaceHeader.vue";
 import PlaceHistory from "../components/PlaceHistory.vue";
 import PlaceGallery from "@/components/PlaceGallery.vue";
 import PlaceResult from "../components/PlaceResult.vue";
+import PlaceReadMore from "../components/PlaceReadMore.vue";
 import PlaceReferences from "@/components/PlaceReferences.vue";
 
 import valinge_sv from "../Locales/sv/Valinge.json";
@@ -79,6 +80,10 @@ useHead({
       :videoSectionTitle="valinge.videoSectionTitle"
       :results="valinge.results"
       :videos="valinge.videos"
+    />
+     <PlaceReadMore
+      :moreTitle="valinge.moreTitle"
+      :more="valinge.more"
     />
     <PlaceReferences
       :more-title="valinge.referencesTitle"
