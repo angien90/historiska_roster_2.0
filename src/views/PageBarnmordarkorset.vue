@@ -5,7 +5,6 @@ import { useI18n } from "vue-i18n";
 
 import PlaceHeader from "../components/PlaceHeader.vue";
 import PlaceHistory from "../components/PlaceHistory.vue";
-import PlaceGallery from "@/components/PlaceGallery.vue";
 import PlaceResult from "../components/PlaceResult.vue";
 
 import barnmordarkorset_sv from "../Locales/sv/Barnmordarkorset.json";
@@ -68,10 +67,6 @@ useHead({
     />
     <PlaceHistory 
       :content="barnmordarkorset.history"  
-    />
-    <PlaceGallery
-      :galleryTitle="barnmordarkorset.galleryTitle"
-      :gallery="barnmordarkorset.gallery"
     />
     <PlaceResult
       :resultTitle="barnmordarkorset.resultTitle"

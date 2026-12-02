@@ -110,13 +110,9 @@
     }
   ],
   "resultTitle": "Sammanfattning från vår utredning",
-  "results": [
-    {
-      "title": "Kommer inom kort",
-      "text": [
-        ""
-      ]
-    }
+  "videoSectionTitle": "Följ med oss på utredningen",
+  "videos": [
+    "https://www.youtube.com/embed/Xi3MDAAEbbE?si=dH825j2sy7LByhwu"
   ],
   "referencesTitle": "Källor",
   "sources": [

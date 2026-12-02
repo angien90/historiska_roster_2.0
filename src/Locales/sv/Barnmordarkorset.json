@@ -20,21 +20,9 @@
       ]
     }
   ],
-  "galleryTitle": "Bildgalleri",
-  "gallery": [
-    {
-      "src": "",
-      "alt": "",
-      "caption": ""
-    }
-  ],
   "resultTitle": "Sammanfattning från vår utredning",
-  "results": [
-    {
-      "title": "Kommer inom kort",
-      "text": [
-        ""
-      ]
-    }
+  "videoSectionTitle": "Följ med oss på utredningen",
+  "videos": [
+    "https://www.youtube.com/embed/BY_vgDcG2NM?si=qHA5b9OZQBwvaX5w"
   ]
 }

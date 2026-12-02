@@ -20,21 +20,9 @@
       ]
     }
   ],
-  "galleryTitle": "Image Gallery",
-  "gallery": [
-    {
-      "src": "",
-      "alt": "",
-      "caption": ""
-    }
-  ],
-  "resultTitle": "Summary of Our Investigation",
-  "results": [
-    {
-      "title": "Coming Soon",
-      "text": [
-        ""
-      ]
-    }
+  "resultTitle": "Summary from our investigation",
+  "videoSectionTitle": "Join us on the investigation",
+  "videos": [
+    "https://www.youtube.com/embed/BY_vgDcG2NM?si=qHA5b9OZQBwvaX5w"
   ]
 }
