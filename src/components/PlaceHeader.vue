@@ -5,7 +5,7 @@ defineProps({
   date: String,
   image: {
     type: [String, Object],
-    required: true,
+    default: null,
   },
   altText: {
     type: String,
@@ -18,7 +18,7 @@ defineProps({
   <header class="place-header text-center">
     <h1>{{ title }}</h1>
     <p class="date">{{ investigation }}:<span class="mobile-break"><br></span> {{ date }}</p>
-    <img :src="image" :alt="altText || title" width="250" height="180" class="responsive-img img-rounded img-shadow img-hover-zoom" loading="lazy"/>
+    <img v-if="image" :src="image" :alt="altText || title" width="250" height="180" class="responsive-img img-rounded img-shadow img-hover-zoom" loading="lazy"/>
   </header>
 </template>
 

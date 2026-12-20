@@ -2,14 +2,14 @@
   "title": "Paranormal Event Together with Lilla Lunden",
   "investigation": "This takes place",
   "investigationDate": "March 20, 2027",
-  "image": "/images/valinge/LillaLundenEvent.webp",
   "history": [
     {
       "heading2": "The Event",
       "text": [
         "On March 20, together with Lilla Lunden, we invite you to an exclusive paranormal evening at Lilla Lunden (Rygg 24, Valinge). It will be an unforgettable evening where historical archives, the farm's unexplained phenomena, great food, and paranormal investigation come together.",
         "See the full evening schedule, package prices, and booking information below:",
-        "<img src='/images/valinge/eventinfo_en.webp' alt='Invitation to Paranormal Evening at Lilla Lunden with schedule, prices, and practical information' style='max-width: 100%; height: auto; border-radius: 8px;' />"
+        "<img src='/images/valinge/eventinfo_en.webp' alt='Invitation to Paranormal Evening at Lilla Lunden with schedule, prices, and practical information' style='max-width: 100%; height: auto; border-radius: 8px;' />",
+        "<div style='margin-top: 24px; text-align: center;'><a href='https://lilla-lunden.lovable.app/hander/paranormal-afton' target='_blank' rel='noopener noreferrer' style='display: inline-block; background-color: #c8a45d; color: #111111; padding: 14px 32px; text-decoration: none; border-radius: 6px; font-weight: bold; letter-spacing: 0.5px;'>Book your spot here</a></div>"
       ]
     }
   ],

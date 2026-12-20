@@ -19,17 +19,21 @@ const lillaLundenEvent = computed(() => {
 });
 
 // Begränsa description till 155 tecken
-const seoDescription = lillaLundenEvent.value.history[0].text[0].slice(0, 155);
+const seoDescription = computed(() =>
+  (lillaLundenEvent.value?.history?.[0]?.text?.[0] || "")
+    .replace(/<[^>]*>/g, "") // rensar ev. HTML-taggar
+    .slice(0, 155)
+);
 
 // Head + JSON-LD schema
-useHead({
+useHead(() => ({
   title: `${lillaLundenEvent.value.title} – Historiska Röster`,
   meta: [
-    { name: "description", content: seoDescription },
+    { name: "description", content: seoDescription.value },
     {
       name: "keywords",
       content:
-        "Rydals Herrgård, Spökjakt, event, hemsökt herrgård, paranormalt, Historiska Röster",
+        "Lilla Lunden, Spökjakt, event, paranormalt, Historiska Röster",
     },
   ],
   link: [
@@ -44,28 +48,26 @@ useHead({
       children: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Event",
-        "name": lillaLundenEvent.value.title,
-        "description": lillaLundenEvent.value.history[0].text[0],
-        "image":
-          "https://www.historiskaroster.se" + lillaLundenEvent.value.image,
-        "startDate": lillaLundenEvent.value.eventDate || "Okänt datum",
-        "endDate": lillaLundenEvent.value.eventEndDate || undefined,
-        "location": {
+        name: lillaLundenEvent.value.title,
+        description: seoDescription.value,
+        startDate: lillaLundenEvent.value.eventDate || undefined,
+        endDate: lillaLundenEvent.value.eventEndDate || undefined,
+        location: {
           "@type": "Place",
-          "name": "Lilla Lunden",
-          "address": {
+          name: "Lilla Lunden",
+          address: {
             "@type": "PostalAddress",
-            "addressLocality": "Lilla Lunden",
-            "addressCountry": "SE",
+            addressLocality: "Lilla Lunden",
+            addressCountry: "SE",
           },
         },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "url": "https://www.historiskaroster.se/lilla-lunden-event",
+        eventStatus: "https://schema.org/EventScheduled",
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        url: "https://www.historiskaroster.se/lilla-lunden-event",
       }),
     },
   ],
-});
+}));
 </script>
 
 <template>
@@ -74,7 +76,6 @@ useHead({
       :title="lillaLundenEvent.title"
       :investigation="lillaLundenEvent.investigation"
       :date="lillaLundenEvent.investigationDate"
-      :image="lillaLundenEvent.image"
     />
     <PlaceHistory 
       :content="lillaLundenEvent.history" 
