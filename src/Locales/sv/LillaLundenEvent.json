@@ -1,0 +1,18 @@
+{
+  "title": "Paranormalt event ihop med Lilla Lunden",
+  "investigation": "Detta äger rum",
+  "investigationDate": "20 mars 2027",
+  "image": "/images/valinge/LillaLundenEvent.webp",
+  "history": [
+    {
+      "heading2": "Eventet",
+      "text": [
+        "Den 20 mars bjuder vi tillsammans med Lilla Lunden in till en exklusiv paranormal afton på Lilla Lunden (Rygg 24, Valinge). Det kommer bli en oförglömlig helkväll där historiska arkiv, gårdens oförklarliga fenomen, god mat och paranormal utredning möts.",
+        "Se hela kvällens program, paketpriser och bokningsinformation här nedan:",
+        "<img src='/images/valinge/eventinfo.webp' alt='Inbjudan till Paranormal afton på Lilla Lunden med program, priser och praktisk information' style='max-width: 100%; height: auto; border-radius: 8px;' />"
+      ]
+    }
+  ],
+  "moreTitle": "Mer om Lilla Lunden",
+  "more": "Mer om Lilla Lunden och vår utredning där kan du se på <a href='/valinge'>denna sida</a>."
+}

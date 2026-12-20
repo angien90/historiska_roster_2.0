@@ -9,6 +9,12 @@ const currentPage = ref(0);
 
 const items = [
   {
+    to: "/lilla-lunden-event",
+    src: "/images/valinge/LillaLundenEvent.webp",
+    alt: "event_place8",
+    label: "event_place8",
+  },
+  {
     to: "/foredrag-kungsbacka",
     src: "/images/foredragKungsbacka/Kungsbacka.webp",
     alt: "event_place7",

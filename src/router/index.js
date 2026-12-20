@@ -27,6 +27,7 @@ const routes = [
   { path: "/brahehus", name: "Brahehus", component: () => import("../views/PageBrahehus.vue") },
   { path: "/barnmordarkorset", name: "Barnmordarkorset", component: () => import("../views/PageBarnmordarkorset.vue") },
   { path: "/valinge", name: "Valinge", component: () => import("../views/PageValinge.vue") },
+  { path: "/lilla-lunden-event", name: "LillaLundenEvent", component: () => import("../views/PageLillaLundenEvent.vue") },
 ];
 
 const router = createRouter({
